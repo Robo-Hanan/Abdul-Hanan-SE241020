@@ -1,0 +1,11 @@
+{
+  "name": "devops-lecture08",
+  "version": "1.0.0",
+  "description": "DevOps Lecture 8 - CI/CD pipeline with GitHub Actions and Docker",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Abdul Hanan (SE241020)",
+  "license": "MIT"
+}
