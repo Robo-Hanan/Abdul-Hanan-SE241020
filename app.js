@@ -4,7 +4,7 @@ const PORT = process.env.PORT || 3000;
 
 const server = http.createServer((req, res) => {
   res.writeHead(200, { 'Content-Type': 'text/plain' });
-  res.end('Hello from Abdul Hanan (SE241020) - Pipeline updated automatically by GitHub Actions!\n');
+  res.end('Hello from DevOps Assignment 1 - CI/CD with GitHub Actions!\n');
 });
 
 server.listen(PORT, () => {

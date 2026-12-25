@@ -1,5 +1,5 @@
-# Abdul-Hanan-SE241020 — DevOps Lecture 8
+# SE241020-AbdulHanan — DevOps Assignment 1
 
-CI/CD pipeline with GitHub Actions: on every push / pull request to `main`, the workflow
-checks out the code, runs checks, logs in to Docker Hub and builds + pushes
-`abdulhananrao/myapp:latest`.
+CI/CD with GitHub Actions. The workflow in `.github/workflows/main.yml` runs
+automatically on every push to `main`: it checks out the code, sets up Node.js,
+starts `app.js` and checks its response.
